@@ -1,0 +1,12 @@
+### Update patient details
+PUT http://localhost:4000/patients/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+
+{
+  "name": "Lohith Puvvala",
+  "email": "lohithpuvvala@gmail.com",
+  "address": "Andhra Pradesh, India.",
+  "dateOfBirth": "2002-02-19"
+}
+
+###
