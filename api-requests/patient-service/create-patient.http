@@ -1,0 +1,13 @@
+### Create a new Patient Entity
+POST http://localhost:4000/patients
+Content-Type: application/json
+
+{
+  "name": "Lohith Puvvala",
+  "email": "lohithpuvvala@gmail.com",
+  "address": "Andhra Pradesh, India.",
+  "dateOfBirth": "2002-02-19",
+  "registeredDate": "2026-11-30"
+}
+
+###
