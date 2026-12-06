@@ -2,7 +2,7 @@ spring:
   application:
     name: patient-service
 
-# UNCOMMENT TO USER IN MEMORY DB OUTSIDE OF DOCKER
+# UNCOMMENT TO USE IN MEMORY DB OUTSIDE OF DOCKER
 
 #  h2:
 #    console:
