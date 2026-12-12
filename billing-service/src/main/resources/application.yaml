@@ -4,3 +4,6 @@ spring:
   grpc:
     server:
       port: 9001
+
+server:
+  port: 4001
