@@ -1,6 +1,10 @@
 spring:
   application:
     name: patient-service
+  kafka:
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.apache.kafka.common.serialization.ByteArraySerializer
 
 # UNCOMMENT TO USE IN MEMORY DB OUTSIDE OF DOCKER
 
@@ -22,6 +26,7 @@ spring:
 #  sql:
 #    init:
 #      mode: always
+
 
 server:
   port: 4000
