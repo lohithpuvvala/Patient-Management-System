@@ -14,7 +14,7 @@ spring:
               predicates:
               - Path=/api/patients/**
               filters:
-              - strip-prefix=1
+              - StripPrefix=1
 
             ## REST CLIENT ->  http://localhost:4004/api-docs/patients
             ## API GATEWAY ->  http://patient-service:4000/v3/api-docs
@@ -23,7 +23,7 @@ spring:
               predicates:
                 - Path=/api-docs/patients
               filters:
-                - rewritePath=/api-docs/patients, /v3/api-docs
+                - RewritePath=/api-docs/patients, /v3/api-docs
 
 server:
   port: 4004
